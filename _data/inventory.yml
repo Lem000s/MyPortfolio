@@ -1,0 +1,90 @@
+- id: "01"
+  name: "Pentest & Recon"
+  short: "OFFSEC"
+  cols: 2
+  rows: 2
+  icon: "laptop"
+  badge: "E"
+  tags: "Kali · Nmap · Burp · HTB · DCPT"
+  desc: "Enumeração de serviços, exploração web/rede, escalação de privilégios e laboratórios práticos no Hack The Box."
+  link: "#posts"
+
+- id: "02"
+  name: "Redes & Firewalls"
+  short: "NET"
+  cols: 2
+  rows: 1
+  icon: "router"
+  tags: "FortiGate · Cisco · VLANs · Wireshark"
+  desc: "Administração de firewalls corporativos, switches gerenciáveis, segmentação de VLANs e análise de tráfego."
+  link: "#about"
+
+- id: "03"
+  name: "Active Directory"
+  short: "AD / WIN"
+  cols: 2
+  rows: 1
+  icon: "shield"
+  tags: "Windows Server · GPO · AD Security"
+  desc: "Gestão de ambientes Windows Server, políticas de grupo e estudo de vetores de ataque e defesa em Active Directory."
+  link: "#about"
+
+- id: "04"
+  name: "Linux & Homelab"
+  short: "LAB"
+  cols: 2
+  rows: 1
+  icon: "server"
+  tags: "Ubuntu · Debian · Proxmox · Docker"
+  desc: "Ambiente isolado em servidor próprio com containers e máquinas virtuais para testes de infra e simulações de ataque."
+  link: "#projects"
+
+- id: "05"
+  name: "Bash"
+  short: "SH"
+  cols: 1
+  rows: 1
+  icon: "terminal"
+  tags: "Bash · Linux CLI"
+  desc: "Scripts em shell para automação de tarefas, coleta de dados e diagnósticos rápidos em servidores Linux."
+  link: "#projects"
+
+- id: "06"
+  name: "Python"
+  short: "PY"
+  cols: 1
+  rows: 1
+  icon: "code"
+  tags: "Python · Scripting"
+  desc: "Desenvolvimento de pequenos utilitários e scripts de apoio para enumeração e automação de rotinas."
+  link: "#projects"
+
+- id: "07"
+  name: "Monitoramento"
+  short: "OBS"
+  cols: 2
+  rows: 1
+  icon: "activity"
+  tags: "Zabbix · Grafana · Logs"
+  desc: "Observabilidade de infraestrutura, alertas de disponibilidade e criação de dashboards técnicos."
+  link: "#about"
+
+- id: "08"
+  name: "PowerShell"
+  short: "PS1"
+  cols: 1
+  rows: 1
+  icon: "bolt"
+  tags: "PowerShell · Windows"
+  desc: "Automação administrativa, auditoria básica e rotinas operacionais em ambientes Windows."
+  link: "#projects"
+
+- id: "09"
+  name: "Write-ups & Relatórios"
+  short: "DOCS"
+  cols: 3
+  rows: 1
+  icon: "book"
+  tags: "Markdown · Metodologia · Mitigação"
+  desc: "Documentação estruturada de máquinas e laboratórios resolvidos, do reconhecimento à recomendação de correção."
+  link: "#posts"

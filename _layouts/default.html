@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="matrix">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | truncate: 160 }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+
+      <nav class="nav">
+        <a href="{{ '/' | relative_url }}">[ home ]</a>
+        <a href="{{ '/#projects' | relative_url }}">[ projects ]</a>
+        <a href="{{ '/#posts' | relative_url }}">[ write-ups ]</a>
+        <a href="{{ '/#about' | relative_url }}">[ sobre ]</a>
+      </nav>
+
+      <div class="theme-switcher" role="group" aria-label="Escolher tema">
+        <button class="swatch" data-theme="matrix" style="--c:#39ff14" title="Matrix"></button>
+        <button class="swatch" data-theme="cyan" style="--c:#38bdf8" title="Cyan"></button>
+        <button class="swatch" data-theme="amber" style="--c:#f59e0b" title="Amber"></button>
+        <button class="swatch" data-theme="mono" style="--c:#d4d4d4" title="Mono"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    {{ content }}
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>{{ site.time | date: "%Y" }} &copy; {{ site.author.name }} // {{ site.title }}</span>
+      <div class="footer__links">
+        <a href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>
+        <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:{{ site.author.email }}">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{{ '/assets/js/terminal.js' | relative_url }}"></script>
+</body>
+</html>
