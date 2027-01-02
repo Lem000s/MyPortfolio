@@ -1,15 +1,15 @@
-title: "lemostrash"
+title: "Relic"
 description: "Infraestrutura de Redes e Sistemas em transição para Segurança Ofensiva (Pentest)."
 url: "https://lem000s.github.io"
 baseurl: "/relic"
 
 author:
-  name: "André"
-  handle: "andre@lemostrash"
+  name: "André de Lemos"
+  handle: "andre@relic"
   role: "Infra & Redes -> Pentest / Sec"
   email: "seuemail@exemplo.com"
-  github: "https://github.com/lemostrash"
-  linkedin: "https://linkedin.com/in/SEU-LINKEDIN"
+  github: "https://github.com/lem000s"
+  linkedin: "https://linkedin.com/in/andredelemos"
 
 collections:
   projects:
