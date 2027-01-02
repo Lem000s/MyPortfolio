@@ -2,18 +2,6 @@
   --bg: #0b0e0c; --surface: #121714; --border: #232d26;
   --text: #e2e8e4; --dim: #829187; --accent: #39ff14;
 }
-[data-theme="cyan"] {
-  --bg: #0c1017; --surface: #131924; --border: #243044;
-  --text: #e6edf3; --dim: #8b9bb4; --accent: #38bdf8;
-}
-[data-theme="amber"] {
-  --bg: #110e0a; --surface: #1a1510; --border: #382c1e;
-  --text: #f3e8d8; --dim: #a89882; --accent: #f59e0b;
-}
-[data-theme="mono"] {
-  --bg: #0e0e0e; --surface: #171717; --border: #2c2c2c;
-  --text: #f0f0f0; --dim: #8c8c8c; --accent: #e5e5e5;
-}
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
